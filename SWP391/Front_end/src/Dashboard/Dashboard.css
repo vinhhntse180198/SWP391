@@ -1,0 +1,197 @@
+/* Dashboard container hiện đại */
+.dashboard-container {
+  background: #fff;
+  border-radius: 24px;
+  padding: 40px 32px;
+  margin-top: 40px;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.13);
+  animation: dashboardFadeIn 0.9s cubic-bezier(0.4, 0, 0.2, 1);
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.dashboard-title {
+  color: #2563eb;
+  font-weight: 900;
+  margin-bottom: 36px;
+  letter-spacing: 1.5px;
+  font-size: 2.4rem;
+  text-align: center;
+  /* Bỏ gradient và hiệu ứng mờ */
+  /* background: linear-gradient(90deg, #2563eb 60%, #4f5bd5 100%); */
+  /* -webkit-background-clip: text; */
+  /* -webkit-text-fill-color: transparent; */
+  /* background-clip: text; */
+  /* text-fill-color: transparent; */
+  /* text-shadow: 0 4px 24px #2563eb22, 0 2px 0 #fff; */
+}
+
+/* Card effect cho các stat-card */
+.stat-card {
+  background: #fff;
+  border-radius: 22px;
+  box-shadow: 0 6px 32px rgba(44, 62, 80, 0.13);
+  padding: 32px 28px 24px 28px;
+  min-width: 220px;
+  min-height: 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  margin-bottom: 0;
+  position: relative;
+  border-left: 7px solid #2563eb;
+  transition: box-shadow 0.22s, transform 0.18s, border 0.22s;
+  cursor: pointer;
+}
+.stat-card:hover {
+  box-shadow: 0 16px 48px rgba(44, 62, 80, 0.18);
+  transform: translateY(-6px) scale(1.03);
+  border-left: 7px solid #4f5bd5;
+}
+.stat-card .stat-icon {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  font-size: 2.3em;
+  opacity: 0.13;
+}
+.stat-card:nth-child(1) {
+  border-left: 7px solid #2563eb;
+}
+.stat-card:nth-child(2) {
+  border-left: 7px solid #4caf50;
+}
+.stat-card:nth-child(3) {
+  border-left: 7px solid #f39c12;
+}
+.stat-card:nth-child(4) {
+  border-left: 7px solid #e67e22;
+}
+
+/* Khoảng cách giữa các card */
+.dashboard-container .stat-row {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 36px;
+}
+
+/* Table hiện đại */
+.dashboard-table {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(44, 62, 80, 0.08);
+  margin-bottom: 32px;
+}
+.dashboard-table th {
+  background: #2563eb;
+  color: #fff;
+  font-weight: 800;
+  text-align: center;
+  font-size: 1.08rem;
+  letter-spacing: 0.5px;
+  padding: 1rem 0.5rem;
+}
+.dashboard-table td {
+  text-align: center;
+  vertical-align: middle;
+  font-size: 1.05rem;
+  padding: 0.8rem 0.5rem;
+}
+.dashboard-table tr:nth-child(even) {
+  background: #f1f3f6;
+}
+.dashboard-table tr {
+  transition: background 0.2s;
+}
+.dashboard-table tr:hover {
+  background: #e3f0ff;
+}
+
+/* Nút hiện đại */
+.btn,
+.btn-primary,
+.btn-secondary,
+.btn-outline-primary,
+.btn-outline-secondary {
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 1.08rem;
+  padding: 0.6rem 1.2rem;
+  transition: background 0.18s, color 0.18s, box-shadow 0.18s, transform 0.15s;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.07);
+}
+.btn-primary {
+  background: linear-gradient(90deg, #2563eb 60%, #4f5bd5 100%);
+  color: #fff;
+  border: none;
+}
+.btn-primary:hover {
+  background: linear-gradient(90deg, #4f5bd5 0%, #2563eb 100%);
+  color: #fff;
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 4px 16px #2563eb33;
+}
+.btn-secondary {
+  background: #6c757d;
+  color: #fff;
+  border: none;
+}
+.btn-secondary:hover {
+  background: #5c636a;
+  color: #fff;
+}
+.btn-outline-primary {
+  background: transparent;
+  color: #2563eb;
+  border: 2px solid #2563eb;
+}
+.btn-outline-primary:hover {
+  background: #2563eb;
+  color: #fff;
+}
+
+/* Badge hiện đại */
+.badge {
+  padding: 0.35em 0.65em;
+  font-size: 0.85em;
+  font-weight: 800;
+  border-radius: 0.5rem;
+}
+.bg-success {
+  background-color: #22c55e !important;
+  color: white;
+}
+.bg-warning {
+  background-color: #ffc107 !important;
+  color: #000;
+}
+
+/* Hiệu ứng chuyển động */
+.card-animate,
+.stat-card {
+  transition: box-shadow 0.22s, transform 0.18s, border 0.22s;
+}
+.card-animate:hover,
+.stat-card:hover {
+  box-shadow: 0 16px 48px rgba(44, 62, 80, 0.18);
+  transform: translateY(-6px) scale(1.03);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .dashboard-container {
+    padding: 18px 4vw 18px 4vw;
+    max-width: 98vw;
+  }
+  .dashboard-title {
+    font-size: 1.3rem;
+  }
+  .dashboard-container .stat-row {
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+}
